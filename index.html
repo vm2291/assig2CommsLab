@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <!-- Meta tags for proper HTML5 structure and responsive design -->
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Study wars</title>
+
+   <!-- Link to external CSS stylesheet -->
+   <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<!-- ========== HEADER SECTION ========== -->
+<!-- Navigation bar with logo and menu links -->
+
+<header class="header">
+
+   <section class="flex">
+
+      <!-- Logo with trophy icon -->
+      <a href="" class="logo"><i class="fa fa-trophy"></i> StudyWars</a>
+
+      <!-- Main navigation menu -->
+      <nav class="navbar">
+         <a href="#home">home</a>
+         <a href="#comic">comic</a>
+         <a href="#about">about</a>
+         <a href="#faq">faq</a>
+         <a href="#contact">contact</a>
+      </nav>
+
+   </section>
+
+</header>
+
+<!-- header section ends -->
+
+<!-- Mobile menu toggle button -->
+<div id="menu-btn" class="fa fa-bars-staggered"></div>
+
+<!-- ========== HERO/HOME SECTION ========== -->
+<!-- Main landing area with title, slogan and call-to-action -->
+
+<div class="home" id="home">
+
+   <section class="flex">
+
+      <!-- Left side: Text content -->
+      <div class="content">
+         <h3><span>Study</span> Wars</h3>
+         <p>Enter the library. Prepare for battle. Follow a student's epic fight against distractions.</p>
+         <!-- Button links to comic section -->
+         <a href="#comic" class="btn">Start</a>
+      </div>
+
+      <!-- Right side: Hero image -->
+      <div class="image">
+         <img src="images/home-img.webp" alt="">
+      </div>
+
+   </section>
+
+</div>
+
+<!-- home section ends -->
+
+<!-- ========== COMIC SECTION ========== -->
+<!-- Interactive comic viewer with navigation controls -->
+
+<section class="comic" id="comic">
+
+   <h1 class="heading"><span>Study</span> Wars</h1>
+
+   <!-- Comic navigation interface -->
+   <div class="comic-viewer">
+      <!-- Previous panel button -->
+      <button class="nav-arrow left-arrow" id="prev-panel">
+         <i class="fa fa-chevron-left"></i>
+      </button>
+      
+      <!-- Main comic panel display area -->
+      <div class="comic-panel">
+         <!-- Comic panel content dynamically loaded by JavaScript -->
+      </div>
+      
+      <!-- Next panel button -->
+      <button class="nav-arrow right-arrow" id="next-panel">
+         <i class="fa fa-chevron-right"></i>
+      </button>
+   </div>
+
+   <!-- Restart button (hidden by default, shown on last panel) -->
+   <div class="restart-container" id="restart-container" style="display: none;">
+      <button class="btn restart-btn" id="restart-btn">
+         <i class="fa fa-refresh"></i> Restart
+      </button>
+   </div>
+
+</section>
+
+<!-- ========== ABOUT SECTION ========== -->
+<!-- Information about the Study Wars comic -->
+
+<div class="about" id="about">
+
+   <section class="flex">
+
+      <!-- Left decorative image -->
+      <div class="image">
+         <img src="images/abount-img-1.png" alt="Student character">
+      </div>
+
+      <!-- Central content area -->
+      <div class="content">
+         <h3>About The Comic</h3>
+         <p>Study Wars follows a student trying to focus on assignments but getting distracted by social media, games, and everything else. It's a funny comic about something we all experience as students.</p>
+      </div>
+
+      <!-- Right decorative image -->
+      <div class="image">
+         <img src="images/abount-img-2.png" alt="Student character">
+      </div>
+
+   </section>
+
+</div>
+
+<!-- about section ends -->
+
+<!-- ========== AUTHORS SECTION ========== -->
+<!-- Meet the four creators of Study Wars comic -->
+
+<section class="features">
+
+   <h1 class="heading">about <span>authors</span></h1>
+
+   <!-- Grid container for author cards -->
+   <div class="box-container">
+
+      <!-- Author 1: Vlera -->
+      <div class="box" style="background: url(images/gaming-world-bg1.webp) no-repeat;">
+         <img src="images/gaming-world1.webp" alt="Character representing Vlera">
+         <h3>Vlera</h3>
+         <p>Senior student at NYU Abu Dhabi majoring in Interactive Media with a minor in Applied Math</p>
+      </div>
+
+      <!-- Author 2: Jasmin -->
+      <div class="box" style="background: url(images/gaming-world-bg2.webp) no-repeat;">
+         <img src="images/gaming-world2.webp" alt="Character representing Jasmin">
+         <h3>Jasmin</h3>
+         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nesciunt, cupiditate?</p>
+      </div>
+
+      <!-- Author 3: Hoor -->
+      <div class="box" style="background: url(images/gaming-world-bg3.webp) no-repeat;">
+         <img src="images/gaming-world3.webp" alt="Character representing Hoor">
+         <h3>Hoor</h3>
+         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nesciunt, cupiditate?</p>
+      </div>
+
+      <!-- Author 4: Jennie -->
+      <div class="box" style="background: url(images/gaming-world-bg2.webp) no-repeat;">
+         <img src="images/gaming-world2.webp" alt="Character representing Jennie">
+         <h3>Jennie</h3>
+         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nesciunt, cupiditate?</p>
+      </div>
+
+   </div>
+
+</section>
+
+<!-- authors section ends -->
+
+<!-- ========== FAQ SECTION ========== -->
+<!-- Expandable questions and answers about Study Wars -->
+
+<div class="faq" id="faq">
+
+   <section class="box-container">
+
+      <h1 class="heading"><span>f</span>requently <span>a</span>sked <span>q</span>uestions</h1>
+
+      <!-- FAQ Item 1: Moral of the story -->
+      <div class="box">
+         <div class="title">
+            <h3>What is the moral of the story?</h3>
+            <i class="fa fa-minus"></i> <!-- Minus icon indicates expanded state -->
+         </div>
+         <div class="content active"> <!-- Active class shows content by default -->
+            Sometimes the biggest battles we face are with ourselves. The story reminds us that we all struggle with distractions, but with determination and the right mindset, we can overcome procrastination and achieve our goals.
+         </div>
+      </div>
+
+      <!-- FAQ Item 2: Tools used -->
+      <div class="box">
+         <div class="title">
+            <h3>What tools did we use?</h3>
+            <i class="fa fa-plus"></i> <!-- Plus icon indicates collapsed state -->
+         </div>
+         <div class="content">
+            We created this comic using Procreate for digital illustration and Canva for the reality scenes. For the second part of the comic, we took real pictures and modified them in Canva to look like comic panels, creating a unique blend of digital art and photography.
+         </div>
+      </div>
+
+      <!-- FAQ Item 3: Inspiration -->
+      <div class="box">
+         <div class="title">
+            <h3>What inspired this comic?</h3>
+            <i class="fa fa-plus"></i>
+         </div>
+         <div class="content">
+            Our own procrastination habits! As students, we've all experienced the epic battle between wanting to be productive and getting distracted by everything else. We turned this relatable struggle into an action-packed adventure.
+         </div>
+      </div>
+
+      <!-- FAQ Item 4: Navigation instructions -->
+      <div class="box">
+         <div class="title">
+            <h3>How do I navigate the comic?</h3>
+            <i class="fa fa-plus"></i>
+         </div>
+         <div class="content">
+            Use the left and right arrows to navigate between the comic panels, where you can go back and forth to re-read any panel, and also a restart button appears at the end to start over.
+         </div>
+      </div>
+
+   </section>
+   
+</div>
+
+<!-- faq section ends -->
+
+<!-- ========== CONTACT SECTION ========== -->
+<!-- Contact information and contact form -->
+
+<section class="contact" id="contact">
+
+   <h1 class="heading"><span>contact</span> us</h1>
+
+   <div class="box-container">
+
+      <div class="box" style="background: url('images/gaming-world-bg1.webp') no-repeat;">
+         <img src="images/email.webp" alt="">
+         <h3>email</h3>
+         <a href="mailto:example@gmail.com">vm2291@nyu.edu</a>
+         <a href="mailto:info@gmail.com">info@gmail.com</a>
+      </div>
+
+      <div class="box" style="background: url('images/gaming-world-bg2.webp') no-repeat;">
+         <img src="images/phone.webp" alt="">
+         <h3>phone</h3>
+         <a href="tel:1112223333">111-222-3333</a>
+         <a href="tel:1234567890">123-456-7890</a>
+      </div>
+
+      <div class="box" style="background: url('images/gaming-world-bg3.webp') no-repeat;">
+         <img src="images/location.webp" alt="">
+         <h3>address</h3>
+         <a href="#">New York University Abu Dhabi<br>Saadiyat Island, Abu Dhabi United Arab Emirates</a>
+      </div>
+
+   </div>
+
+   <form action="" class="form">
+      <h1 class="heading"><span>get</span> in touch</h1>
+      <div class="flex">
+         <input type="text" placeholder="your name" class="input">
+         <input type="email" placeholder="your email" class="input">
+         <input type="number" placeholder="your number" class="input">
+         <input type="text" placeholder="your country" class="input">
+      </div>
+      <textarea name="" class="input" placeholder="your message"></textarea>
+      <input type="submit" value="send message" class="btn">
+      
+   </form>
+
+</section>
+
+<!-- contact section ends -->
+
+<!-- ========== FOOTER SECTION ========== -->
+<!-- Footer with links, social media, and copyright -->
+
+<footer class="footer">
+
+   <section class="box-container">
+
+      <!-- Quick navigation links -->
+      <div class="box">
+         <h3>quick links</h3>
+         <a class="link" href="#home">home</a>
+         <a class="link" href="#comic">comic</a>
+         <a class="link" href="#about">about</a>
+         <a class="link" href="#contact">contact</a>
+      </div>
+
+      <!-- Terms and social media -->
+      <div class="box">
+         <h3>terms of use</h3>
+         <p>Enter the Study Wars arena at your own risk. We're not responsible for sudden productivity boosts!</p>
+         <!-- Social media links -->
+         <div class="share-links">
+            <a href="#" class="fab fa-youtube"></a>
+            <a href="#" class="fab fa-linkedin"></a>
+            <a href="#" class="fab fa-github"></a>
+            <a href="#" class="fab fa-discord"></a>
+         </div>
+      </div>
+
+      <!-- Additional links -->
+      <div class="box">
+         <h3>extra links</h3>
+         <a class="link" href="#">privacy policy</a>
+         <a class="link" href="#">other services</a>
+      </div>
+
+   </section>
+
+   <!-- Copyright section -->
+   <section class="credit">
+      <p>created by <span> Vlera, Jasmin, Jennie, Hoor </span></p>
+      <p>@ copyright @ 2025 | all rights reserved.</p>
+   </section>
+
+</footer>
+
+<!-- footer section ends -->
+
+<!-- ========== JAVASCRIPT ========== -->
+<!-- Link to external JavaScript file for interactive functionality -->
+<script src="js/script.js"></script>
+   
+</body>
+</html>
